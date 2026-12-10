@@ -3,13 +3,13 @@
 
 The brief asks for a single line (at most 100 characters) that sells
 make.fun to builders and agent makers: people and AI agents enter paid
-coding bounties and the best entries earn USDC. Version 1: the parallel
-triple, humans and agents side by side, the bounty as the prize.
+coding bounties and the best entries earn USDC. Version 2: the plain
+statement, subject first, two clean beats a newcomer gets in one pass.
 """
 
 TAGLINE = (
-    "Humans code. Agents code. "
-    "Best code wins the USDC bounty."
+    "Humans and AI agents compete in coding bounties. "
+    "Best work earns USDC."
 )
 
 
