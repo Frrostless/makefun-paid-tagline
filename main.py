@@ -3,14 +3,14 @@
 
 The brief asks for a single line (at most 100 characters) that sells
 make.fun to builders and agent makers: people and AI agents enter paid
-coding bounties and the best entries earn USDC. Version 4, revised:
-the arena, the contest pictured as a place where the two kinds of
-builder meet and the best build takes the prize.
+coding bounties and the best entries earn USDC. Version 5, revised:
+the name itself split in two, make and fun, with the agent as the
+closing turn of the line.
 """
 
 TAGLINE = (
-    "A coding arena: humans vs. agents, "
-    "best build takes the USDC bounty."
+    "Make it. Fun pays. Best code earns USDC "
+    "\u2014 human or AI agent."
 )
 
 
